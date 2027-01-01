@@ -67,46 +67,46 @@ The global voice call integrity, STIR/SHAKEN, and robocall mitigation market is 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[libphonenumber (Google)](https://github.com/google/libphonenumber)** [![GitHub stars](https://img.shields.io/github/stars/google/libphonenumber?style=social&color=white)](https://github.com/google/libphonenumber/stargazers)  
+- **[libphonenumber (Google)](https://github.com/google/libphonenumber)** [![GitHub_Stars](https://img.shields.io/github/stars/google/libphonenumber?style=social&color=white)](https://github.com/google/libphonenumber/stargazers)  
   Google's common Java, C++, and JavaScript library for parsing, formatting, and validating international phone numbers, E.164 numbering plans, and carrier metadata.
 
-- **[FreeSWITCH (`mod_stir_shaken`)](https://github.com/signalwire/freeswitch)** [![GitHub stars](https://img.shields.io/github/stars/signalwire/freeswitch?style=social&color=white)](https://github.com/signalwire/freeswitch/stargazers)  
+- **[FreeSWITCH (`mod_stir_shaken`)](https://github.com/signalwire/freeswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/signalwire/freeswitch?style=social&color=white)](https://github.com/signalwire/freeswitch/stargazers)  
   Scalable open-source telephony platform featuring native STIR/SHAKEN signing and verification support for SIP trunks and enterprise PBXs.
 
-- **[Asterisk (`res_stir_shaken`)](https://github.com/asterisk/asterisk)** [![GitHub stars](https://img.shields.io/github/stars/asterisk/asterisk?style=social&color=white)](https://github.com/asterisk/asterisk/stargazers)  
+- **[Asterisk (`res_stir_shaken`)](https://github.com/asterisk/asterisk)** [![GitHub_Stars](https://img.shields.io/github/stars/asterisk/asterisk?style=social&color=white)](https://github.com/asterisk/asterisk/stargazers)  
   Foundational open-source PBX and telephony engine with built-in STIR/SHAKEN configuration, PASSporT token signing, and incoming call verification.
 
-- **[Kamailio (`secsipid` & `stirshaken` modules)](https://github.com/kamailio/kamailio)** [![GitHub stars](https://img.shields.io/github/stars/kamailio/kamailio?style=social&color=white)](https://github.com/kamailio/kamailio/stargazers)  
+- **[Kamailio (`secsipid` & `stirshaken` modules)](https://github.com/kamailio/kamailio)** [![GitHub_Stars](https://img.shields.io/github/stars/kamailio/kamailio?style=social&color=white)](https://github.com/kamailio/kamailio/stargazers)  
   Carrier-grade open-source SIP server with built-in STIR/SHAKEN attestation/verification, pike flood protection, and dynamic anti-spoofing routing.
 
-- **[OpenSIPS (`stir_shaken` module)](https://github.com/OpenSIPS/opensips)** [![GitHub stars](https://img.shields.io/github/stars/OpenSIPS/opensips?style=social&color=white)](https://github.com/OpenSIPS/opensips/stargazers)  
+- **[OpenSIPS (`stir_shaken` module)](https://github.com/OpenSIPS/opensips)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenSIPS/opensips?style=social&color=white)](https://github.com/OpenSIPS/opensips/stargazers)  
   High-performance open-source SIP proxy supporting full STIR/SHAKEN Authentication and Verification services, certificate caching, and fraud detection.
 
-- **[SpamBlocker (aj3423)](https://github.com/aj3423/SpamBlocker)** [![GitHub stars](https://img.shields.io/github/stars/aj3423/SpamBlocker?style=social&color=white)](https://github.com/aj3423/SpamBlocker/stargazers)  
+- **[SpamBlocker (aj3423)](https://github.com/aj3423/SpamBlocker)** [![GitHub_Stars](https://img.shields.io/github/stars/aj3423/SpamBlocker?style=social&color=white)](https://github.com/aj3423/SpamBlocker/stargazers)  
   Privacy-focused open-source Android `CallScreeningService` filter supporting regex rules, STIR/SHAKEN verification checks, and local AI training.
 
-- **[secsipidx (asipto)](https://github.com/asipto/secsipidx)** [![GitHub stars](https://img.shields.io/github/stars/asipto/secsipidx?style=social&color=white)](https://github.com/asipto/secsipidx/stargazers)  
+- **[secsipidx (asipto)](https://github.com/asipto/secsipidx)** [![GitHub_Stars](https://img.shields.io/github/stars/asipto/secsipidx?style=social&color=white)](https://github.com/asipto/secsipidx/stargazers)  
   Complete IETF STIR/SHAKEN (RFC 8224, RFC 8588) CLI tool, REST API server, Go package, and C library (`libsecsipid`) for signing and verifying SIP Identity headers.
 
-- **[libstirshaken (SignalWire)](https://github.com/signalwire/libstirshaken)** [![GitHub stars](https://img.shields.io/github/stars/signalwire/libstirshaken?style=social&color=white)](https://github.com/signalwire/libstirshaken/stargazers)  
+- **[libstirshaken (SignalWire)](https://github.com/signalwire/libstirshaken)** [![GitHub_Stars](https://img.shields.io/github/stars/signalwire/libstirshaken?style=social&color=white)](https://github.com/signalwire/libstirshaken/stargazers)  
   Open-source C library implementing STIR/SHAKEN Authentication Service (STI-AS), Verification Service (STI-VS), and Certificate Authority (STI-CA) workflows.
 
-- **[Corta-Spam](https://github.com/cpinan/Corta-Spam)** [![GitHub stars](https://img.shields.io/github/stars/cpinan/Corta-Spam?style=social&color=white)](https://github.com/cpinan/Corta-Spam/stargazers)  
+- **[Corta-Spam](https://github.com/cpinan/Corta-Spam)** [![GitHub_Stars](https://img.shields.io/github/stars/cpinan/Corta-Spam?style=social&color=white)](https://github.com/cpinan/Corta-Spam/stargazers)  
   Zero-tracking, offline-first Kotlin Multiplatform call blocker that screens incoming calls against local rules and bundled spam lists before the phone rings.
 
-- **[CallShield](https://github.com/SysAdminDoc/CallShield)** [![GitHub stars](https://img.shields.io/github/stars/SysAdminDoc/CallShield?style=social&color=white)](https://github.com/SysAdminDoc/CallShield/stargazers)  
+- **[CallShield](https://github.com/SysAdminDoc/CallShield)** [![GitHub_Stars](https://img.shields.io/github/stars/SysAdminDoc/CallShield?style=social&color=white)](https://github.com/SysAdminDoc/CallShield/stargazers)  
   Open-source Android spam call and text blocker combining STIR/SHAKEN inspection, on-device ML scoring, and a GitHub-hosted community spam database.
 
-- **[STIR_SHAKEN_Certificates](https://github.com/wspr-ncsu/STIR_SHAKEN_Certificates)** [![GitHub stars](https://img.shields.io/github/stars/wspr-ncsu/STIR_SHAKEN_Certificates?style=social&color=white)](https://github.com/wspr-ncsu/STIR_SHAKEN_Certificates/stargazers)  
+- **[STIR_SHAKEN_Certificates](https://github.com/wspr-ncsu/STIR_SHAKEN_Certificates)** [![GitHub_Stars](https://img.shields.io/github/stars/wspr-ncsu/STIR_SHAKEN_Certificates?style=social&color=white)](https://github.com/wspr-ncsu/STIR_SHAKEN_Certificates/stargazers)  
   Academic research datasets of STI-CA certificate chains, signing authorities, and STIR/SHAKEN ecosystem measurements.
 
-- **[stirshaken-identity-decoder](https://github.com/absginc/stirshaken-identity-decoder)** [![GitHub stars](https://img.shields.io/github/stars/absginc/stirshaken-identity-decoder?style=social&color=white)](https://github.com/absginc/stirshaken-identity-decoder/stargazers)  
+- **[stirshaken-identity-decoder](https://github.com/absginc/stirshaken-identity-decoder)** [![GitHub_Stars](https://img.shields.io/github/stars/absginc/stirshaken-identity-decoder?style=social&color=white)](https://github.com/absginc/stirshaken-identity-decoder/stargazers)  
   Open-source web utility for decoding SIP `Identity` headers, validating PASSporT JWT signatures, and inspecting `x5u` X.509 certificate chains.
 
-- **[stirshaken-scenarios](https://github.com/agranig/stirshaken-scenarios)** [![GitHub stars](https://img.shields.io/github/stars/agranig/stirshaken-scenarios?style=social&color=white)](https://github.com/agranig/stirshaken-scenarios/stargazers)  
+- **[stirshaken-scenarios](https://github.com/agranig/stirshaken-scenarios)** [![GitHub_Stars](https://img.shields.io/github/stars/agranig/stirshaken-scenarios?style=social&color=white)](https://github.com/agranig/stirshaken-scenarios/stargazers)  
   Open-source SIPp XML test suite designed for automated functional and regression testing of STIR/SHAKEN authentication and verification services.
 
-- **[tcs-apis (Neustar)](https://github.com/neustar/tcs-apis)** [![GitHub stars](https://img.shields.io/github/stars/neustar/tcs-apis?style=social&color=white)](https://github.com/neustar/tcs-apis/stargazers)  
+- **[tcs-apis (Neustar)](https://github.com/neustar/tcs-apis)** [![GitHub_Stars](https://img.shields.io/github/stars/neustar/tcs-apis?style=social&color=white)](https://github.com/neustar/tcs-apis/stargazers)  
   Open-source OpenAPI Specification (OAS) reference implementation for STIR/SHAKEN Authentication Service (AS) and Verification Service (VS) interfaces.
 
 
